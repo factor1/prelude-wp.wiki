@@ -1,0 +1,1 @@
+Welcome to the prelude-wp wiki! We will be building this out a little more, giving some insight to what you can do with Prelude. Any feedback on documentation or code itself should be opened as an issue. 
